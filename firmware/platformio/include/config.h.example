@@ -1,0 +1,21 @@
+/*
+ * Copy to include/config.local.h to override tunables without editing config.h.
+ * config.local.h is gitignored via **/config.local.h in the repo .gitignore.
+ *
+ * Example:
+ *
+ *   #ifndef ESC_MIN
+ *   #define ESC_MIN 1000
+ *   #endif
+ */
+
+#ifndef CONFIG_LOCAL_EXAMPLE_H
+#define CONFIG_LOCAL_EXAMPLE_H
+
+// Uncomment and customize as needed:
+// #define ESC_MIN 1000
+// #define ESC_MAX 2000
+// #define COMP_ALPHA 0.98f
+// #define FAILSAFE_TIMEOUT_MS 200
+
+#endif
